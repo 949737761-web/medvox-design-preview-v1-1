@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="88" height="24" viewBox="0 0 88 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#231;&#159;&#169;&#229;&#189;&#162;&#229;&#164;&#135;&#228;&#187;&#189; 11">
+<path d="M0 4C0 1.79086 1.79086 0 4 0L84 0C86.2091 0 88 1.79086 88 4V20C88 22.2091 86.2091 24 84 24H4C1.79086 24 0 22.2091 0 20V4Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+<mask id="stroke0_229_3283" fill="white">
+<path d="M0 4C0 1.79086 1.79086 0 4 0L84 0C86.2091 0 88 1.79086 88 4V20C88 22.2091 86.2091 24 84 24H4C1.79086 24 0 22.2091 0 20V4Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path d="M4 24H84C86.2091 24 88 22.2091 88 20V4C88 1.79086 86.2091 0 84 0L4 0C1.79086 0 0 1.79086 0 4V20C0 22.2091 1.79086 24 4 24Z" stroke="#C5CAD5" mask="url(#stroke0_229_3283)"/>
+</g>
+</svg>

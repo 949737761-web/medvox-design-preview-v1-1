@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="908.8" height="970.08" viewBox="0 0 908.8 970.08" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Rectangle 24" opacity="0.9" filter="url(#filter0_f_407_4853)">
+<use xlink:href="#stroke0_407_4853" fill="white"/>
+<use xlink:href="#stroke0_407_4853" fill="url(#paint0_linear_407_4853)"/>
+<mask id="stroke1_407_4853" fill="white">
+<use xlink:href="#stroke0_407_4853"/>
+</mask>
+<path d="M439.62 255.576L367.98 272.038C301.217 287.378 253.9 346.801 253.9 415.304V704.18C253.9 710.807 259.273 716.18 265.9 716.18H642.9C649.527 716.18 654.9 710.807 654.9 704.18V415.304C654.9 346.801 607.583 287.378 540.82 272.038L469.18 255.576C459.453 253.341 449.346 253.341 439.62 255.576Z" stroke-width="2" stroke="#EBEEF2" mask="url(#stroke1_407_4853)"/>
+</g>
+<defs>
+<filter id="filter0_f_407_4853" x="0" y="-2.14577e-06" width="908.8" height="970.08" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="126.95" result="effect1_foregroundBlur_407_4853"/>
+</filter>
+<linearGradient id="paint0_linear_407_4853" x1="458.842" y1="303.348" x2="458.842" y2="646.506" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6BDAED"/>
+<stop offset="0.956731" stop-color="white"/>
+</linearGradient>
+<path id="stroke0_407_4853" d="M253.9 415.304C253.9 346.801 301.217 287.378 367.98 272.038L439.62 255.576C449.346 253.341 459.453 253.341 469.18 255.576L540.82 272.038C607.583 287.378 654.9 346.801 654.9 415.304V704.18C654.9 710.807 649.527 716.18 642.9 716.18H265.9C259.273 716.18 253.9 710.807 253.9 704.18V415.304Z"/>
+</defs>
+</svg>
